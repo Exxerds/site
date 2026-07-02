@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danilchebotarev.ru/sitemap.xml
